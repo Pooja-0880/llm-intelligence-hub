@@ -1,0 +1,50 @@
+
+[
+  {
+    "id": "B001",
+    "category": "simple_qa",
+    "prompt": "What is an API? Explain in two sentences.",
+    "expected_points": [
+      "Explains what an API is",
+      "Mentions communication between software systems"
+    ]
+  },
+  {
+    "id": "B002",
+    "category": "summarization",
+    "prompt": "Summarize this text in three bullet points: Artificial intelligence is transforming banking operations. Banks use AI for fraud detection, customer service automation, credit risk assessment, and document processing. These applications help improve operational efficiency and customer experience.",
+    "expected_points": [
+      "Mentions banking operations",
+      "Identifies important AI applications",
+      "Mentions efficiency or customer experience"
+    ]
+  },
+  {
+    "id": "B003",
+    "category": "reasoning",
+    "prompt": "A bank processes 10000 account opening applications daily. If 15 percent require manual review, how many applications require manual review? Explain your calculation.",
+    "expected_points": [
+      "Correct answer: 1500",
+      "Shows calculation"
+    ]
+  },
+  {
+    "id": "B004",
+    "category": "coding",
+    "prompt": "Write a Python function that checks whether a given string is a palindrome. Include a simple example.",
+    "expected_points": [
+      "Provides valid Python code",
+      "Correctly checks palindrome strings",
+      "Includes an example"
+    ]
+  },
+  {
+    "id": "B005",
+    "category": "instruction_following",
+    "prompt": "Explain machine learning in exactly three numbered points. Each point must contain no more than 15 words.",
+    "expected_points": [
+      "Exactly three numbered points",
+      "Each point has no more than 15 words"
+    ]
+  }
+]
