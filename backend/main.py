@@ -1,9 +1,16 @@
 from fastapi import FastAPI
+from dotenv import load_dotenv
+
+# load env config 
+load_dotenv()
+
+from backend.api.chat import router as chat_router
+
 
 app = FastAPI(
     title = "LLM Intelligence Hub",
     description = "LLM Benchmarking, Gateway and Quality Monitoring Platform",
-    version="0.1.0"
+    version="0.2.0"
 )
 
 # GET request to the root URL, app executes the function below
@@ -25,3 +32,14 @@ def health_check():
     return {
         "status": "As per the standard policies!"
     }
+    
+# Register the chat API
+app.include_router(
+    chat_router, 
+    prefix = '/api/v1',
+    tags = ['LLM Chat']
+)
+
+    
+    
+    
